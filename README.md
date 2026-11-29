@@ -2,8 +2,14 @@ Its a website! Sphinx + ablog
 
 ## Run locally
 
-1. From this directory install dependencies with `npm install`
-2. Run the server with `npm start`
+Requires [uv](https://docs.astral.sh/uv/).
+
+1. Create the venv and install dependencies: `uv sync`
+2. Serve a live-reloading version of the site: `uv run serve.py`
+   - opens http://127.0.0.1:8000 and rebuilds/refreshes the page whenever you save a file
+   - extra args pass through to `sphinx-autobuild`, e.g. `uv run serve.py --port 9000`
+
+To do a one-off full build into `_website/`: `uv run ablog build`
 
 ## Build the production docker image
 

@@ -3,3 +3,4 @@ _website/
 *.mp4
 .doctrees/
 __pycache__/
+.venv/

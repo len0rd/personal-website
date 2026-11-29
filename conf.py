@@ -21,6 +21,15 @@ extensions = [
 
 templates_path = ["_templates"]
 
+# keep sphinx from scanning build output, the venv, and other non-content dirs
+exclude_patterns = [
+    "_website",
+    ".doctrees",
+    ".venv",
+    "extern",
+    "README.md",
+]
+
 blog_baseurl = "https://lenord.me/"
 # A path relative to the configuration directory for posts archive pages.
 blog_path = "posts"

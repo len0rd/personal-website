@@ -15,6 +15,10 @@ To do a one-off full build into `_website/`: `uv run ablog build`
 
 `docker build -t leo_website:latest .`
 
+The site is rendered during the image build (dependencies pinned by `uv.lock`), and the final image
+only contains the static html plus a python http server on port 8090.
+Make sure the `extern/rail_diagram` submodule is checked out before building.
+
 ## Run the production container
 
 `docker run --rm -td -p 9999:8090 --name=leo_website leo_website:latest`

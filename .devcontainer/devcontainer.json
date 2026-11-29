@@ -4,5 +4,5 @@
         "dockerfile": "../Dockerfile",
         "target": "dev",
     },
-    "forwardPorts": [8090]
+    "forwardPorts": [8000]
 }
